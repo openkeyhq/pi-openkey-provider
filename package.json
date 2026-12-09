@@ -1,0 +1,27 @@
+{
+	"name": "@openkeyhq/pi-openkey-provider",
+	"version": "0.1.0",
+	"description": "OpenKey provider for pi: OpenAI, Anthropic, Google, DeepSeek and more with one OpenKey API key",
+	"keywords": ["pi-package", "openkey", "llm", "provider"],
+	"license": "MIT",
+	"author": "OpenKey",
+	"homepage": "https://openkey.ai",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/openkeyhq/pi-openkey-provider.git"
+	},
+	"type": "module",
+	"files": ["extensions", "README.md", "LICENSE"],
+	"pi": {
+		"extensions": ["./extensions/openkey.ts"]
+	},
+	"peerDependencies": {
+		"@earendil-works/pi-coding-agent": "*"
+	},
+	"engines": {
+		"node": ">=22.19.0"
+	},
+	"scripts": {
+		"test": "node --test test/openkey.test.ts"
+	}
+}
